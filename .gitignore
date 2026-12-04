@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Local runtime state and user data
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+app/chroma_db/
+app/documents/
+
+# Logs and local test/cache output
+*.log
+.pytest_cache/
+tests/
+
+# Local secrets/config variants
+.env.*
+!.env.example
